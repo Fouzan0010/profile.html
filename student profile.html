@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+body{
+    background:#f2f2f2;
+    font-family:Arial, sans-serif;
+}
+
+.card{
+    width:320px;
+    margin:60px auto;
+    background:rgb(106,200,224);
+    border-radius:15px;
+    box-shadow:0 0 15px gray;
+    overflow:hidden;
+}
+
+.card img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    display:block;
+    margin:20px auto;
+    border:4px solid white;
+}
+
+.info{
+    background:rgb(146,164,222);
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    width:110px;
+    height:40px;
+    border:none;
+    border-radius:20px;
+    color:white;
+    cursor:pointer;
+    margin:10px 5px;
+    font-size:16px;
+}
+
+.follow{
+    background:green;
+}
+
+.details{
+    background:#1565c0;
+}
+
+a{
+    color:white;
+    text-decoration:none;
+}
+
+#popup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:280px;
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    box-shadow:0 0 15px gray;
+}
+
+#popup h2{
+    text-align:center;
+}
+
+.close{
+    background:red;
+    width:100px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <img src="me.jpeg" alt="Profile">
+
+    <div class="info">
+
+        <h2>Fouzan Ahmed</h2>
+
+        <p style="font-size: 18px; margin-top: -10px;">UI/UX Designer</p>
+
+        <p style="font-size: 18px; margin-top: -10px;">Institute of Wipro </p>
+
+        <button class="follow">
+            <a href="https://www.instagram.com/" target="_blank">Follow</a>
+        </button>
+
+        <button class="details" onclick="showPopup()">
+            Details
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Details Card -->
+<div id="popup">
+
+    <h2>Student Details</h2>
+
+    <p><b>Name:</b> Fouzan Ahmed</p>
+    <p><b>Qualification:</b> Computer Science</p>
+    <p><b>Department:</b> Information Technology</p>
+    <p><b>Email:</b> fouzan@example.com</p>
+    <p><b>Skills:</b> HTML, CSS, JavaScript, Bootstrap</p>
+
+    <center>
+        <button class="close" onclick="closePopup()">Close</button>
+    </center>
+
+</div>
+
+<script>
+function showPopup(){
+    document.getElementById("popup").style.display="block";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+</script>
+
+</body>
+</html>
